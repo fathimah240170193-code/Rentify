@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_header" android:orientation="vertical" android:paddingBottom="20dp" android:paddingHorizontal="22dp" android:paddingTop="44dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/items_title" android:textColor="@color/white" android:textSize="22sp" android:textStyle="bold" />
+<TextView android:id="@+id/tvCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/gray" android:textSize="12sp" tools:text="8 barang" />
+</LinearLayout>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnSort" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sort" android:textColor="@color/gold" />
+</LinearLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilSearch" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/search_hint_items" app:endIconMode="clear_text" app:startIconDrawable="@drawable/ic_search" app:startIconTint="@color/navy">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etSearch" android:layout_width="match_parent" android:layout_height="wrap_content" android:imeOptions="actionSearch" android:inputType="text" android:maxLines="1" />
+</com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+<com.google.android.material.chip.ChipGroup android:id="@+id/chipGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="16dp" android:paddingVertical="8dp" app:selectionRequired="true" app:singleLine="true" app:singleSelection="true" />
+</HorizontalScrollView>
+<FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:padding="16dp" android:visibility="gone" />
+<include android:id="@+id/states" layout="@layout/view_states" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout></LinearLayout>
