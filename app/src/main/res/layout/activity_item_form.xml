@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/navy" app:navigationContentDescription="@string/cd_back" app:navigationIcon="@drawable/ic_back" app:navigationIconTint="@color/white" app:titleTextColor="@color/white" />
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="180dp" app:cardBackgroundColor="@color/card" app:cardCornerRadius="22dp" app:cardElevation="8dp">
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+<ImageView android:id="@+id/ivPhoto" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/cd_photo" android:padding="60dp" android:src="@drawable/ic_box" app:tint="@color/gray" />
+<TextView android:id="@+id/tvPhotoHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="14dp" android:text="@string/add_photo" android:textColor="@color/text_secondary" android:textSize="12sp" />
+</FrameLayout></com.google.android.material.card.MaterialCardView>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+<com.google.android.material.button.MaterialButton android:id="@+id/btnCamera" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:text="@string/btn_camera" android:textColor="@color/navy" app:cornerRadius="14dp" app:strokeColor="@color/navy" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnGallery" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:text="@string/btn_gallery" android:textColor="@color/navy" app:cornerRadius="14dp" app:strokeColor="@color/navy" />
+</LinearLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilName" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_item_name">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" android:maxLines="1" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilCategory" style="@style/Rentify.TextInput.Light.Dropdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_category">
+<com.google.android.material.textfield.MaterialAutoCompleteTextView android:id="@+id/actvCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="none" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPrice" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_price">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:maxLines="1" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilStock" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_stock">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etStock" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:maxLines="1" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDiscount" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_discount">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etDiscount" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:maxLines="1" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilLocation" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_location">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" android:maxLines="1" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnLocation" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/use_location" android:textColor="@color/navy" />
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDesc" style="@style/Rentify.TextInput.Light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="@string/hint_desc">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/etDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="top" android:inputType="textMultiLine|textCapSentences" android:minLines="3" />
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:indeterminate="true" android:visibility="invisible" app:indicatorColor="@color/gold" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnSave" style="@style/Rentify.Button" android:layout_width="match_parent" android:layout_height="58dp" android:layout_marginTop="8dp" android:text="@string/save" />
+</LinearLayout></ScrollView></LinearLayout>
