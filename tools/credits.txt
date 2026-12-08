@@ -1,0 +1,17 @@
+﻿seed_01.jpg | File:2022-02-17 Sony alpha 6400 IMG20220217210008.jpg | Eckhard Henkel | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:2022-02-17_Sony_alpha_6400_IMG20220217210008.jpg
+seed_02.jpg | File:Panoramakopf mit Canon EOS 700D IMG 4886.jpg | Hubertl | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Panoramakopf_mit_Canon_EOS_700D_IMG_4886.jpg
+seed_03.jpg | File:GoPro Hero (8009036215).jpg | umgeSEHen.eu from Berlin, Deutschland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:GoPro_Hero_(8009036215).jpg
+seed_04.jpg | File:Dome tent in the BWCA (CDM11452CT).jpg | ModalPeak | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dome_tent_in_the_BWCA_(CDM11452CT).jpg
+seed_05.jpg | File:Large family camping tent.jpg | KeepActive Australia from Melbourne, VIC, Australia | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Large_family_camping_tent.jpg
+seed_06.jpg | File:A backpack with trekking poles and shoes.jpg | SGrabarczuk (WMF) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_backpack_with_trekking_poles_and_shoes.jpg
+seed_07.jpg | File:Kwiggle-Faltrad.jpg | Kwiggle | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kwiggle-Faltrad.jpg
+seed_08.jpg | File:InFocus IN34.jpg | Dave Pape | Public domain | https://commons.wikimedia.org/wiki/File:InFocus_IN34.jpg
+seed_09.jpg | File:Beats By Dr. Dre Pill Portable Bluetooth Speaker Black N2.jpg | Beats | CC0 | https://commons.wikimedia.org/wiki/File:Beats_By_Dr._Dre_Pill_Portable_Bluetooth_Speaker_Black_N2.jpg
+seed_10.jpg | File:Dan-Sound AV-60 PA speaker stack with built-in cassette recorder (Denmark, around 1990).jpg | Silly Little Man | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Dan-Sound_AV-60_PA_speaker_stack_with_built-in_cassette_recorder_(Denmark,_around_1990).jpg
+seed_11.jpg | File:DJI Mavic Mini waving.jpg | SimonWaldherr | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:DJI_Mavic_Mini_waving.jpg
+seed_12.jpg | File:Gaming computers (1).jpg | Notdjey | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Gaming_computers_(1).jpg
+seed_13.jpg | File:Teardown of MacBook Pro 16 inch laptop.jpg | Netha Hussain | CC0 | https://commons.wikimedia.org/wiki/File:Teardown_of_MacBook_Pro_16_inch_laptop.jpg
+seed_14.jpg | File:Projector Screen stand.jpg | Srini297 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Projector_Screen_stand.jpg
+seed_15.jpg | File:Panasonic Cordless Drill & Driver EY1DD2, Ottobrunn (20250410-P1046293).jpg | Matti Blume | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Panasonic_Cordless_Drill_%26_Driver_EY1DD2,_Ottobrunn_(20250410-P1046293).jpg
+seed_16.jpg | File:2 الحداد.jpg | Sofiane mohammed amri | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2_%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF.jpg
+seed_17.jpg | File:Folding chairs in a display.jpg | Suyash.dwivedi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Folding_chairs_in_a_display.jpg
