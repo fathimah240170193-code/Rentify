@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" app:cardBackgroundColor="@color/card" app:cardCornerRadius="22dp" app:cardElevation="8dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/tvItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="14sp" android:textStyle="bold" tools:text="Kamera Sony A6400 ×1" />
+<TextView android:id="@+id/tvDates" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:textColor="@color/text_secondary" android:textSize="11sp" tools:text="24 Nov 2026 – 27 Nov 2026 · 3 hari" />
+<TextView android:id="@+id/tvWho" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_secondary" android:textSize="11sp" tools:text="Pemilik: Dimas" />
+</LinearLayout>
+<TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_badge" android:paddingHorizontal="10dp" android:paddingVertical="4dp" android:textSize="10sp" android:textStyle="bold" tools:text="Menunggu" />
+</LinearLayout>
+<TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/navy" android:textSize="15sp" android:textStyle="bold" tools:text="Rp450.000" />
+<LinearLayout android:id="@+id/actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="end" android:orientation="horizontal" android:visibility="gone">
+<com.google.android.material.button.MaterialButton android:id="@+id/btnAction2" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginEnd="8dp" android:textColor="@color/error" android:textSize="13sp" app:cornerRadius="14dp" app:strokeColor="@color/error" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnAction1" style="@style/Rentify.Button" android:layout_width="wrap_content" android:layout_height="44dp" android:textSize="13sp" app:cornerRadius="14dp" />
+</LinearLayout></LinearLayout></com.google.android.material.card.MaterialCardView>

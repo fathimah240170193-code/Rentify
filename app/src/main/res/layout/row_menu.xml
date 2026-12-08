@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:minHeight="58dp" android:orientation="horizontal" android:paddingHorizontal="16dp">
+<ImageView android:id="@+id/ivIcon" android:layout_width="38dp" android:layout_height="38dp" android:background="@drawable/bg_circle_gray" android:importantForAccessibility="no" android:padding="9dp" app:tint="@color/navy" />
+<TextView android:id="@+id/tvTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:textColor="@color/navy" android:textSize="14sp" android:textStyle="bold" />
+<TextView android:id="@+id/tvBadge" android:layout_width="wrap_content" android:layout_height="22dp" android:background="@drawable/bg_badge_red" android:gravity="center" android:minWidth="22dp" android:paddingHorizontal="6dp" android:textColor="@color/white" android:textSize="11sp" android:textStyle="bold" android:visibility="gone" />
+<ImageView android:id="@+id/ivChevron" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginStart="8dp" android:importantForAccessibility="no" android:src="@drawable/ic_chevron" app:tint="@color/text_secondary" />
+<com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/switchRow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+</LinearLayout>

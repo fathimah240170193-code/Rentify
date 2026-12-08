@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/navy" app:navigationContentDescription="@string/cd_back" app:navigationIcon="@drawable/ic_back" app:navigationIconTint="@color/white" app:title="@string/booking_title" app:titleTextColor="@color/white" />
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/card" app:cardCornerRadius="22dp" app:cardElevation="8dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView android:id="@+id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="16sp" android:textStyle="bold" tools:text="Kamera Sony A6400" />
+<TextView android:id="@+id/tvPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/gold_dark" android:textSize="14sp" android:textStyle="bold" tools:text="Rp150.000/hari" />
+<TextView android:id="@+id/tvStock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/text_secondary" android:textSize="12sp" tools:text="Stok 2" />
+</LinearLayout></com.google.android.material.card.MaterialCardView>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnDates" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="58dp" android:layout_marginTop="16dp" android:text="@string/pick_dates" android:textColor="@color/navy" app:cornerRadius="18dp" app:icon="@drawable/ic_calendar" app:iconTint="@color/gold" app:strokeColor="@color/navy" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center_vertical" android:orientation="horizontal">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/quantity" android:textColor="@color/navy" android:textSize="14sp" android:textStyle="bold" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnMinus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="48dp" android:layout_height="48dp" android:insetBottom="0dp" android:insetTop="0dp" android:padding="0dp" android:text="−" android:textColor="@color/navy" app:cornerRadius="24dp" app:strokeColor="@color/navy" />
+<TextView android:id="@+id/tvQty" android:layout_width="40dp" android:layout_height="wrap_content" android:gravity="center" android:textColor="@color/navy" android:textSize="16sp" android:textStyle="bold" tools:text="1" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnPlus" style="@style/Rentify.Button" android:layout_width="48dp" android:layout_height="48dp" android:insetBottom="0dp" android:insetTop="0dp" android:padding="0dp" android:text="+" app:cornerRadius="24dp" />
+</LinearLayout>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" app:cardBackgroundColor="@color/card" app:cardCornerRadius="22dp" app:cardElevation="8dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/summary" android:textColor="@color/navy" android:textSize="14sp" android:textStyle="bold" />
+<TextView android:id="@+id/tvCalc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="@color/text_secondary" android:textSize="13sp" tools:text="Rp150.000 × 3 hari × 1 unit" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/total" android:textColor="@color/navy" android:textSize="15sp" android:textStyle="bold" />
+<TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" tools:text="Rp450.000" />
+</LinearLayout></LinearLayout></com.google.android.material.card.MaterialCardView>
+<com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:indeterminate="true" android:visibility="invisible" app:indicatorColor="@color/gold" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnConfirm" style="@style/Rentify.Button" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="8dp" android:text="@string/confirm_rent" />
+</LinearLayout></ScrollView></LinearLayout>
