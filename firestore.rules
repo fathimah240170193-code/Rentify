@@ -1,0 +1,63 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Profil pengguna: hanya pemilik akun
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Barang: semua user login boleh melihat, hanya pemilik yang boleh ubah/hapus
+    match /items/{itemId} {
+      function validItem() {
+        let d = request.resource.data;
+        return d.name is string && d.name.size() > 0 && d.name.size() <= 100
+            && d.pricePerDay is number && d.pricePerDay > 0
+            && d.stock is number && d.stock >= 0
+            && (!('imageBase64' in d) || d.imageBase64.size() < 500000);
+      }
+      allow read: if request.auth != null;
+      // Klausa kedua hanya untuk data contoh (id "seed_..."). Hapus setelah data terisi jika ingin lebih ketat.
+      allow create: if request.auth != null
+                    && validItem()
+                    && (request.resource.data.ownerId == request.auth.uid
+                        || (itemId.matches('seed_.*') && request.resource.data.ownerId.matches('seed_.*')));
+      // Data contoh boleh ditimpa ulang (mis. mengganti foto); pemilik fiktifnya tidak boleh diubah.
+      allow update: if request.auth != null
+                    && itemId.matches('seed_.*')
+                    && request.resource.data.ownerId == resource.data.ownerId
+                    && validItem();
+      allow update: if request.auth != null
+                    && resource.data.ownerId
+                    && request.resource.data.ownerId == resource.data.ownerId
+                    && validItem();
+      allow delete: if request.auth != null
+                    && resource.data.ownerId == request.auth.uid;
+    }
+
+    // Penyewaan: hanya penyewa dan pemilik barang yang boleh melihat
+    match /rentals/{rentalId} {
+      allow read: if request.auth != null
+                  && (resource.data.renterId == request.auth.uid || resource.data.ownerId == request.auth.uid);
+      allow create: if request.auth != null
+                    && request.resource.data.renterId == request.auth.uid
+                    && request.resource.data.ownerId != request.auth.uid
+                    && request.resource.data.status == 'PENDING'
+                    && request.resource.data.quantity >= 1
+                    && request.resource.data.total is number
+                    && request.resource.data.ownerId ==
+                       get(/databases/$(database)/documents/items/$(request.resource.data.itemId)).data.ownerId;
+      allow update: if request.auth != null
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+                    && (
+                      (resource.data.ownerId == request.auth.uid
+                        && request.resource.data.status in ['ACTIVE', 'REJECTED', 'DONE'])
+                      ||
+                      (resource.data.renterId == request.auth.uid
+                        && resource.data.status == 'PENDING'
+                        && request.resource.data.status == 'CANCELED')
+                    );
+      allow delete: if false;
+    }
+  }
+}
